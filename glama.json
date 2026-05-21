@@ -1,6 +1,8 @@
 {
   "$schema": "https://glama.ai/mcp/schemas/server.json",
-  "maintainers": [
-    "Rumblingb"
-  ]
+  "maintainers": ["Rumblingb"],
+  "description": "HackerNews stories, comments, users and job postings via MCP. Free.",
+  "categories": ["data"],
+  "license": "MIT",
+  "homepage": "https://rumblingb.github.io/hackernews-mcp/"
 }
