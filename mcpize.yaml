@@ -5,8 +5,6 @@ name: hackernews-mcp
 description: 'Access HackerNews stories, comments, and user profiles directly from AI agents via the Model Context Protocol.'
 runtime: python
 entry: server.py
-build:
-  install: pip install -r requirements.txt
 startCommand:
   type: stdio
   command: python3
